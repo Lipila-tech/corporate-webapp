@@ -1,21 +1,7 @@
 import React from 'react';
-import { ArrowUpRight, CreditCard, GraduationCap, Sparkles } from 'lucide-react';
+import { ArrowUpRight, CreditCard } from 'lucide-react';
 
 const PRODUCTS = [
-  {
-    name: 'Tipzed',
-    label: 'For creators',
-    description: 'A platform that helps Zambian creators earn from the content and communities they build.',
-    href: 'https://tipzed.space',
-    icon: Sparkles,
-  },
-  {
-    name: 'SchAdmin',
-    label: 'For schools',
-    description: 'Cloud-based school management that keeps administrators, teachers, learners, and families connected.',
-    href: 'https://schadmin.cloud',
-    icon: GraduationCap,
-  },
   {
     name: 'Limopay',
     label: 'For businesses and developers',
@@ -33,7 +19,7 @@ const Products: React.FC = () => (
         <h2 className="text-4xl lg:text-5xl font-extrabold text-slate-900 mb-6">Tools built for African realities</h2>
         <p className="text-xl text-slate-600">We turn real challenges into simple cloud products that people can use every day.</p>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 max-w-md">
         {PRODUCTS.map(({ name, label, description, href, icon: Icon }) => (
           <a key={name} href={href} target={href.startsWith('http') ? '_blank' : undefined} rel={href.startsWith('http') ? 'noreferrer' : undefined} className="group bg-white p-8 rounded-3xl border border-slate-100 hover:border-indigo-200 hover:shadow-xl transition-all">
             <div className="w-14 h-14 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center mb-7"><Icon /></div>

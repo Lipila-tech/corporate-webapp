@@ -34,7 +34,7 @@ const Hero: React.FC = () => {
           <div className="flex-1 text-center lg:text-left z-10">
             <div className="inline-flex items-center px-4 py-2 rounded-full bg-indigo-50 text-indigo-700 text-xs sm:text-sm font-semibold mb-8 animate-pulse shadow-sm border border-indigo-100">
               <Sparkles className="w-4 h-4 mr-2" />
-              Empowering African Enterprises
+              Connecting Innovation
             </div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-7xl font-extrabold text-slate-900 leading-[1.1] mb-8 min-h-[140px] sm:min-h-[160px] lg:min-h-[200px]">
@@ -47,8 +47,8 @@ const Hero: React.FC = () => {
             </h1>
 
             <p className="text-lg sm:text-xl text-slate-600 mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-medium">
-              Lipila Technologies is a Zambian technology company building cloud-based software and payment solutions for small businesses, sole proprietors, and growing enterprises across Africa.
-              We're the bridge between your business and mobile money — helping you accept payments, manage operations, and scale without the complexity.
+              Lipila Technologies Limited is a Zambian company operating across technology, motor vehicle parts and accessories, and financial services.
+              We combine practical industry knowledge with reliable software development and customer-focused solutions for businesses and individuals.
             </p>
 
 
@@ -69,12 +69,6 @@ const Hero: React.FC = () => {
             </div>
 
             <div className="mt-16 flex flex-col sm:flex-row items-center justify-center lg:justify-start space-y-4 sm:space-y-0 sm:space-x-8 text-slate-400">
-              <span className="text-xs font-bold tracking-widest uppercase">TRUSTED BY TEAMS AT:</span>
-              <div className="flex items-center space-x-6 grayscale opacity-60">
-                <span className="font-black text-xl tracking-tighter italic">Switch Connections</span>
-                <span className="font-black text-xl tracking-tighter italic">VetiCare</span>
-                <span className="font-black text-xl tracking-tighter italic">Kygro</span>
-              </div>
             </div>
           </div>
 
@@ -85,15 +79,15 @@ const Hero: React.FC = () => {
               </div>
               
               {/* Floating Badge */}
-              <div className="absolute -bottom-5 right-4 sm:-bottom-6 sm:right-6 bg-white/95 p-3 sm:p-4 rounded-xl sm:rounded-2xl shadow-xl border border-slate-100 flex items-center space-x-3 animate-bounce hover:animate-none transition-all cursor-default hidden sm:flex">
+              {/* <div className="absolute -bottom-5 right-4 sm:-bottom-6 sm:right-6 bg-white/95 p-3 sm:p-4 rounded-xl sm:rounded-2xl shadow-xl border border-slate-100 flex items-center space-x-3 animate-bounce hover:animate-none transition-all cursor-default hidden sm:flex">
                 <div className="w-9 h-9 sm:w-10 sm:h-10 bg-emerald-100 text-emerald-600 rounded-xl flex items-center justify-center">
                   <CreditCard className="w-5 h-5" />
                 </div>
                 <div>
-                  <div className="font-extrabold text-slate-900 text-sm sm:text-base">Mobile money, made simpler</div>
-                  <div className="text-xs text-slate-500">One bridge for business payments</div>
+                  <div className="font-extrabold text-slate-900 text-sm sm:text-base">Connecting Innovation</div>
+                  <div className="text-xs text-slate-500">Our technology, automotive, and financial solutions</div>
                 </div>
-              </div>
+              </div> */}
 
               {/* Decorative Circle */}
               <div className="absolute -top-12 -right-12 w-32 h-32 bg-indigo-600/10 rounded-full blur-3xl -z-10 animate-pulse"></div>

@@ -15,7 +15,7 @@ const Footer: React.FC = () => {
               <span className="text-2xl font-extrabold text-white">Lipila</span>
             </div>
             <p className="mb-8 max-w-xs leading-relaxed">
-              A Zambian technology company building cloud software and payment bridges for African businesses.
+              A Zambian company providing software development, motor vehicle parts and accessories, and financial services.
             </p>
             <div className="flex space-x-4">
               <a href="#" className="hover:text-indigo-400 transition-colors"><Twitter size={20} /></a>
@@ -28,10 +28,9 @@ const Footer: React.FC = () => {
           <div>
             <h4 className="text-white font-bold mb-6">Solutions</h4>
             <ul className="space-y-4">
-              <li><a href="#products" className="hover:text-white transition-colors">Tipzed</a></li>
-              <li><a href="#products" className="hover:text-white transition-colors">SchAdmin</a></li>
-              <li><a href="#products" className="hover:text-white transition-colors">Limopay</a></li>
-              <li><a href="#solutions" className="hover:text-white transition-colors">Custom software</a></li>
+              <li><a href="#motor-vehicle-parts" className="hover:text-white transition-colors">Motor vehicle parts</a></li>
+              <li><a href="#computer-programming" className="hover:text-white transition-colors">Computer programming</a></li>
+              <li><a href="#financial-services" className="hover:text-white transition-colors">Financial services</a></li>
             </ul>
           </div>
 
@@ -47,7 +46,7 @@ const Footer: React.FC = () => {
 
           <div>
             <h4 className="text-white font-bold mb-6">Stay Updated</h4>
-            <p className="text-sm mb-4">Questions about a product or payment integration?</p>
+            <p className="text-sm mb-4">Questions about any of our business services or Limopay?</p>
             <div className="flex">
               <a href="mailto:service@lipila.tech" className="bg-indigo-600 text-white px-4 py-2 rounded-lg font-bold hover:bg-indigo-700">Email us</a>
             </div>

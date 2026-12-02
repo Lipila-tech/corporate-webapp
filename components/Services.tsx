@@ -23,7 +23,8 @@ const Services: React.FC = () => {
           {SERVICES.map((service) => (
             <div
               key={service.id}
-              className="group flex flex-col p-8 bg-slate-50 rounded-[2rem] border border-slate-100 hover:border-indigo-200 hover:bg-white hover:shadow-2xl transition-all duration-500"
+              id={service.id}
+              className="group scroll-mt-28 flex flex-col p-8 bg-slate-50 rounded-[2rem] border border-slate-100 hover:border-indigo-200 hover:bg-white hover:shadow-2xl transition-all duration-500"
             >
               <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-indigo-600 shadow-sm mb-8 group-hover:bg-indigo-600 group-hover:text-white transition-all duration-500">
                 {ICON_MAP[service.icon]}
@@ -43,7 +44,7 @@ const Services: React.FC = () => {
               </div>
 
               <div className="pt-6 border-t border-slate-100">
-                <span className="text-xs font-bold text-indigo-600 uppercase tracking-widest">Category: {service.category}</span>
+                <span className="text-xs font-bold text-indigo-600 uppercase tracking-widest">{service.code} · {service.category}</span>
               </div>
             </div>
           ))}

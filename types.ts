@@ -4,7 +4,8 @@ export interface Service {
   title: string;
   description: string;
   icon: string;
-  category: 'SaaS' | 'Payments' | 'Enterprise' | 'Retail';
+  category: 'Software' | 'Automotive' | 'Financial';
+  code: string;
   benefits: string[];
 }
 

@@ -12,30 +12,30 @@ const About: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row items-center gap-16">
           <div className="flex-1 grid grid-cols-2 gap-4">
-            {img2Url && <GoogleImage driveUrl={img2Url} alt="Tean work image" className="rounded-2xl shadow-lg mt-8"/>}
+            {img2Url && <GoogleImage driveUrl={img2Url} alt="Team work" className="rounded-2xl shadow-lg mt-8"/>}
             {img1Url && <GoogleImage driveUrl={img1Url} alt="Simple Office Life" className="rounded-2xl shadow-lg"/>}
           </div>
           
           <div className="flex-1">
             <h2 className="text-indigo-600 font-bold tracking-wider uppercase text-sm mb-3">About Lipila Technologies</h2>
             <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-              Lipila Technologies Limited is a Zambian software company founded to solve a critical problem: small businesses and sole proprietors in Africa can't easily access mobile money payment systems without complex API requirements and multiple intermediaries.
+              Lipila Technologies Limited is a Zambian diversified company serving customers through three core business areas: computer programming, the sale of motor vehicle parts and accessories, and financial intermediation.
             </p>
 
             <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-              We're building the bridge. Through our cloud-based platforms and Limopay API gateway, we make it simple for businesses to accept mobile money payments, manage operations, and scale across Africa — all without needing deep technical knowledge or expensive infrastructure.
+              We develop software for real operational needs, supply parts and accessories for vehicle owners and workshops, and provide financial services including loans. Each area is delivered with a practical, customer-first approach.
             </p>
 
             <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-              Our products include Tipzed (helping creators monetize content), SchAdmin (school management system), and Limopay (mobile money integration platform). Each solves real problems for real African businesses.
+              Limopay, our mobile money payment gateway, is a technology product within the company. It complements our wider computer programming and software development activities rather than defining the whole business.
             </p>
             
             <ul className="space-y-4">
               {[
                 "Built by Africans, for African markets",
-                "Designed for small businesses and creators",
-                "Cloud-based, accessible from anywhere",
-                "Mobile-first payments without API complexity"
+                "Practical solutions across three industries",
+                "Reliable software and technical support",
+                "Customer-focused parts and financial services"
               ].map((item, idx) => (
                 <li key={idx} className="flex items-start">
                   <div className="mt-1 mr-3 text-emerald-500">

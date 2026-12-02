@@ -3,7 +3,7 @@ import React from 'react';
 const IMPACT = [
   ['Zambia', 'Where we started'],
   ['Africa', 'Where we are going'],
-  ['3 products', 'Built for real users'],
+  ['3 business areas', 'Technology, automotive, and finance'],
 ];
 
 const Impact: React.FC = () => (

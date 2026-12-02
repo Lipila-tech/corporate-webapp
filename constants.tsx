@@ -1,55 +1,54 @@
 
 import React from 'react';
-import { Layout, CreditCard, Code, GraduationCap, ShoppingBag, Building2, Briefcase,Guitar, Rocket, Heart, TrendingUp, Users } from 'lucide-react';
+import { Layout, CreditCard, Code, GraduationCap, ShoppingBag, Building2, Briefcase, Guitar, Rocket, Heart, TrendingUp, Users, CarFront, Landmark } from 'lucide-react';
 import { Service, JobPosition } from './types';
 
 export const SERVICES: Service[] = [
   {
-  id: 'custom',
-  title: 'Cloud Software Built for Your Business',
-  description: "You're running a small business or solo operation, but standard software doesn't fit. We build cloud systems tailored to how you actually work — no complicated setup, no bloated features, just what you need.",
-  icon: 'Code',
-  category: 'Enterprise',
+  id: 'motor-vehicle-parts',
+  title: 'Motor Vehicle Parts and Accessories',
+  description: 'We supply motor vehicle parts and accessories for individual vehicle owners, workshops, and fleet operators.',
+  icon: 'CarFront',
+  category: 'Automotive',
+  code: '4530',
   benefits: [
-    'Software designed for your exact workflow',
-    'Cloud-based (access from anywhere, anytime)',
-    'You own your data, we manage the technology'
+    'Vehicle parts and accessory sourcing',
+    'Solutions for workshops and fleet operators',
+    'Support for personal and commercial vehicles'
   ]
 },
   {
-  id: 'saas',
-  title: 'Ready-Made Cloud Platforms',
-  description: 'We build complete platforms for specific industries. From creator monetization (Tipzed) to school management (SchAdmin), our cloud software lets you focus on your business while we handle the technology. No coding required.',
-  icon: 'Layout',
-  category: 'SaaS',
+  id: 'computer-programming',
+  title: 'Computer Programming',
+  description: 'We design, build, and maintain software tailored to the needs of businesses, organisations, and public-facing services.',
+  icon: 'Code',
+  category: 'Software',
+  code: '6201',
   benefits: [
-    'Scale from day one without changing systems',
-    'Automatic updates and security patches included',
-    'Real-time insights from your data'
+    'Custom web and mobile applications',
+    'Cloud software and system integrations',
+    'Application maintenance and technical support'
   ]
 },
 {
-  id: 'payments',
-  title: 'Mobile Money Payment Bridge',
-  description: "Can't get direct access to Airtel, MTN, or Zamtel APIs? We bridge that gap. Our Limopay API lets you integrate mobile money payments into your system without the hassle of dealing with multiple providers or complex integrations.",
-  icon: 'CreditCard',
-  category: 'Payments',
+  id: 'financial-services',
+  title: 'Financial Services',
+  description: 'We provide financial services, including loan solutions, for individuals and businesses that need accessible and practical financing.',
+  icon: 'Landmark',
+  category: 'Financial',
+  code: '6419',
   benefits: [
-    'Accept payments from any mobile network',
-    'Automatic settlement and reconciliation',
-    'Zero setup fees, transparent pricing'
+    'Personal and business loans',
+    'Clear application and repayment terms',
+    'Financing designed around customer needs'
   ]
 }
-
-
 ];
 
 export const TAGLINES = [
   "Zambian Tech, African Scale.",
   "Mobile Money Integration That Works.",
-  "Software for Small Businesses. Built Here.",
-  "Payments Without API Access Limits.",
-  "Technology That Grows with African Business."
+  "Software for Small Businesses. Built Here."
 ];
 
 
@@ -138,7 +137,7 @@ export const CULTURE_POINTS = [
   },
   {
     title: 'Impact That Matters',
-    desc: 'Your work contributes to real outcomes — helping businesses operate better, move money securely, and expand access to digital tools.',
+    desc: 'Your work contributes to practical outcomes across software, automotive supply, and financial services.',
     icon: <Users className="w-6 h-6 text-indigo-600" />
   }
 ];
@@ -153,5 +152,7 @@ export const ICON_MAP: Record<string, React.ReactNode> = {
   Building2: <Building2 className="w-6 h-6" />,
   Briefcase: <Briefcase className="w-6 h-6" />,
   Guitar: <Guitar className="w-6 h-6" />,
-  Rocket: <Rocket className="w-6 h-6" />
+  Rocket: <Rocket className="w-6 h-6" />,
+  CarFront: <CarFront className="w-6 h-6" />,
+  Landmark: <Landmark className="w-6 h-6" />
 };
