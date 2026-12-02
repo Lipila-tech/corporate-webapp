@@ -45,10 +45,10 @@ export const SERVICES: Service[] = [
 }
 ];
 
-export const TAGLINES = [
-  "Zambian Tech, African Scale.",
-  "Mobile Money Integration That Works.",
-  "Software for Small Businesses. Built Here."
+export const CORE_VALUES = [
+  "Quality Parts. Reliable Mobility.",
+  "Innovation That Solves Real Problems.",
+  "Responsible Finance. Opportunity for Growth."
 ];
 
 

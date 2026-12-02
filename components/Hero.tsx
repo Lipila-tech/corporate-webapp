@@ -1,11 +1,11 @@
 
 import React, { useState, useEffect } from 'react';
-import { ArrowRight, CreditCard, Sparkles } from 'lucide-react';
-import { TAGLINES } from '../constants';
+import { ArrowRight, Sparkles } from 'lucide-react';
+import { CORE_VALUES } from '../constants';
 import GoogleImage from './GoogleImage'
 
 const Hero: React.FC = () => {
-  const [taglineIndex, setTaglineIndex] = useState(0);
+  const [coreValueIndex, setCoreValueIndex] = useState(0);
   const [isVisible, setIsVisible] = useState(true);
   const bannerUrl = "https://drive.google.com/file/d/18qDDZjO2DVVQoIYKTexjRsPE8njH_hV4/view?usp=drive_link";
 
@@ -13,7 +13,7 @@ const Hero: React.FC = () => {
     const interval = setInterval(() => {
       setIsVisible(false);
       setTimeout(() => {
-        setTaglineIndex((prev) => (prev + 1) % TAGLINES.length);
+        setCoreValueIndex((prev) => (prev + 1) % CORE_VALUES.length);
         setIsVisible(true);
       }, 500);
     }, 4000);
@@ -38,11 +38,11 @@ const Hero: React.FC = () => {
             </div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-7xl font-extrabold text-slate-900 leading-[1.1] mb-8 min-h-[140px] sm:min-h-[160px] lg:min-h-[200px]">
-              Modern Solutions for <br className="hidden sm:block" />
+              Our Core Values <br className="hidden sm:block" />
               <span 
                 className={`inline-block text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-emerald-500 transition-all duration-500 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
               >
-                {TAGLINES[taglineIndex]}
+                {CORE_VALUES[coreValueIndex]}
               </span>
             </h1>
 
