@@ -23,6 +23,6 @@ export async function askAssistant(prompt: string): Promise<string> {
     return data.reply;
   } catch (error) {
     console.error("Assistant error:", error);
-    return "The Lipila Assistant is currently unavailable. Please try again later.";
+    return "The Lipila Technologies Assistant is currently unavailable. Please try again later.";
   }
 }

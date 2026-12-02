@@ -47,7 +47,7 @@ const Hero: React.FC = () => {
             </h1>
 
             <p className="text-lg sm:text-xl text-slate-600 mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-medium">
-              Lipila is a Zambian technology company building cloud-based software and payment solutions for small businesses, sole proprietors, and growing enterprises across Africa.
+              Lipila Technologies is a Zambian technology company building cloud-based software and payment solutions for small businesses, sole proprietors, and growing enterprises across Africa.
               We're the bridge between your business and mobile money — helping you accept payments, manage operations, and scale without the complexity.
             </p>
 

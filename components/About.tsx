@@ -17,7 +17,7 @@ const About: React.FC = () => {
           </div>
           
           <div className="flex-1">
-            <h2 className="text-indigo-600 font-bold tracking-wider uppercase text-sm mb-3">About Lipila</h2>
+            <h2 className="text-indigo-600 font-bold tracking-wider uppercase text-sm mb-3">About Lipila Technologies</h2>
             <p className="text-lg text-slate-600 mb-8 leading-relaxed">
               Lipila Technologies Limited is a Zambian software company founded to solve a critical problem: small businesses and sole proprietors in Africa can't easily access mobile money payment systems without complex API requirements and multiple intermediaries.
             </p>
