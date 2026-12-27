@@ -12,6 +12,7 @@ import Careers from './components/Careers';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import AIAssistant from './components/AIAssistant';
+import ScrollCue from './components/ScrollCue';
 import Login from './components/Admin/Login';
 import Dashboard from './components/Admin/Dashboard';
 // Pointing to your new API service
@@ -80,6 +81,7 @@ const App: React.FC = () => {
       </main>
       <Footer />
       <AIAssistant />
+      <ScrollCue />
       
       {/* Hidden Admin Entry Link */}
       <div className="fixed bottom-4 left-4 z-50 opacity-0 hover:opacity-100 transition-opacity">

@@ -160,8 +160,8 @@ const Contact: React.FC = () => {
                   <MapPin />
                 </div>
                 <div>
-                  <div className="text-slate-400 text-sm">Visit Us</div>
-                  <div className="text-xl font-bold">Kitwe, Zambia</div>
+                  <div className="text-slate-400 text-sm">Address</div>
+                  <div className="text-xl font-bold">3808 Jacaranda Dr Buyantanshi, Kitwe Zambia</div>
                 </div>
               </div>
             </div>

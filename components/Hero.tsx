@@ -47,8 +47,7 @@ const Hero: React.FC = () => {
             </h1>
 
             <p className="text-lg sm:text-xl text-slate-600 mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-medium">
-              Lipila Technologies Limited is a Zambian company operating across technology, motor vehicle parts and accessories, and financial services.
-              We combine practical industry knowledge with reliable software development and customer-focused solutions for businesses and individuals.
+              Lipila Technologies Limited is a Zambian technology company specialising in software development, digital solutions, IT services, and cybersecurity. We build reliable, innovative solutions that help businesses and individuals operate more efficiently and grow. We also operate in motor vehicle parts and accessories and financial services, offering practical solutions across multiple industries.
             </p>
 
 

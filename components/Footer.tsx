@@ -12,7 +12,7 @@ const Footer: React.FC = () => {
               <div className="w-8 h-8 bg-indigo-600 rounded flex items-center justify-center">
                 <span className="text-white font-bold text-lg">L</span>
               </div>
-              <span className="text-2xl font-extrabold text-white">Lipila</span>
+              <span className="text-2xl font-extrabold text-white">Lipila Technologies</span>
             </div>
             <p className="mb-8 max-w-xs leading-relaxed">
               A Zambian company providing software development, motor vehicle parts and accessories, and financial services.
@@ -21,7 +21,7 @@ const Footer: React.FC = () => {
               <a href="#" className="hover:text-indigo-400 transition-colors"><Twitter size={20} /></a>
               <a href="#" className="hover:text-indigo-400 transition-colors"><Linkedin size={20} /></a>
               <a href="https://github.com/Lipila-tech/" className="hover:text-indigo-400 transition-colors"><Github size={20} /></a>
-              <a href="#" className="hover:text-indigo-400 transition-colors"><Facebook size={20} /></a>
+              <a href="https://www.facebook.com/lipilatechnologies" className="hover:text-indigo-400 transition-colors"><Facebook size={20} /></a>
             </div>
           </div>
 

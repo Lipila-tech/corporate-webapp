@@ -19,7 +19,7 @@ const About: React.FC = () => {
           <div className="flex-1">
             <h2 className="text-indigo-600 font-bold tracking-wider uppercase text-sm mb-3">About Lipila Technologies</h2>
             <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-              Lipila Technologies Limited is a Zambian diversified company serving customers through three core business areas: computer programming, the sale of motor vehicle parts and accessories, and financial intermediation.
+              Lipila Technologies Limited is a Zambian technology company specialising in software development, digital solutions, IT services, and cybersecurity. We build reliable, innovative solutions that help businesses and individuals operate more efficiently and grow. We also operate in motor vehicle parts and accessories and financial services, offering practical solutions across multiple industries.
             </p>
 
             <p className="text-lg text-slate-600 mb-8 leading-relaxed">
