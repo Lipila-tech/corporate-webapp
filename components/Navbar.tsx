@@ -3,7 +3,11 @@ import React, { useState, useEffect } from 'react';
 import { Menu, X, Lock } from 'lucide-react';
 import GoogleImage from './GoogleImage'
 
-const Navbar: React.FC = () => {
+interface NavbarProps {
+  isAuthenticated: boolean;
+}
+
+const Navbar: React.FC<NavbarProps> = ({ isAuthenticated }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const logoUrl = "https://drive.google.com/file/d/1XydaHBNtrkzIfea5Bt9sADs87lL7Ef72/view?usp=drive_link";
@@ -21,7 +25,7 @@ const Navbar: React.FC = () => {
     { name: 'About', href: '#about' },
     { name: 'Careers', href: '#careers' },
     { name: 'Contact', href: '#contact' },
-    // { name: 'Admin', href: '#admin', isSpecial: true },
+    ...(isAuthenticated ? [{ name: 'Admin', href: '#admin', isSpecial: true }] : []),
   ];
 
   return (
@@ -59,7 +63,7 @@ const Navbar: React.FC = () => {
               href="#contact"
               className="bg-indigo-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-indigo-700 transition-all transform hover:scale-105"
             >
-              Get Started
+              Get in Touch
             </a>
           </div>
 
@@ -96,7 +100,7 @@ const Navbar: React.FC = () => {
             onClick={() => setIsOpen(false)}
             className="bg-indigo-600 text-white text-center px-6 py-3 rounded-xl font-semibold hover:bg-indigo-700"
           >
-            Get Started
+            Get in Touch
           </a>
         </div>
       )}

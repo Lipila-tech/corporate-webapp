@@ -66,7 +66,7 @@ const App: React.FC = () => {
   // 2. Public View Logic
   return (
     <div className="min-h-screen">
-      <Navbar />
+      <Navbar isAuthenticated={isAdminLoggedIn} />
       <main>
         <Hero />
         <Services />
